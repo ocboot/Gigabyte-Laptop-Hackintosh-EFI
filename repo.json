@@ -1,0 +1,49 @@
+{
+  "repo": "Gigabyte-Laptop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Gigabyte Laptop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Gigabyte Laptop (4 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "gigabyte"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Gigabyte/AERO/15 WB XB KB SB YB",
+      "slug": "gigabyte-aero-15-wb-xb-kb-sb-yb-efi",
+      "title_en": "Gigabyte AERO 15 WB XB KB SB YB",
+      "folder": "Gigabyte-AERO-15-WB-XB-KB-SB-YB",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Gigabyte/AERO/15X 15W v8",
+      "slug": "gigabyte-aero-15x-15w-v8-efi",
+      "title_en": "Gigabyte AERO 15X 15W v8",
+      "folder": "Gigabyte-AERO-15X-15W-v8",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Gigabyte/AERO/17 SA",
+      "slug": "gigabyte-aero-17-sa-efi",
+      "title_en": "Gigabyte AERO 17 SA",
+      "folder": "Gigabyte-AERO-17-SA",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Gigabyte/AORUS/15G KB SB WB XB YB",
+      "slug": "gigabyte-aorus-15g-kb-sb-wb-xb-yb-efi",
+      "title_en": "Gigabyte AORUS 15G KB SB WB XB YB",
+      "folder": "Gigabyte-AORUS-15G-KB-SB-WB-XB-YB",
+      "version": "1.0.8"
+    }
+  ]
+}

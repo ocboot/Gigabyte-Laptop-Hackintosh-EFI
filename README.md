@@ -17,10 +17,10 @@
 
 ## Supported Models
 
-- **Gigabyte AERO 15 WB XB KB SB YB** — [EFI Download](https://github.com/ocboot/Gigabyte-Laptop-Hackintosh-EFI/releases/download/latest/Gigabyte-AERO-15-WB-XB-KB-SB-YB-EFI.7z) · [Details](https://ocboot.com/gigabyte-aero-15-wb-xb-kb-sb-yb-efi/)
-- **Gigabyte AERO 15X 15W v8** — [EFI Download](https://github.com/ocboot/Gigabyte-Laptop-Hackintosh-EFI/releases/download/latest/Gigabyte-AERO-15X-15W-v8-EFI.7z) · [Details](https://ocboot.com/gigabyte-aero-15x-15w-v8-efi/)
-- **Gigabyte AERO 17 SA** — [EFI Download](https://github.com/ocboot/Gigabyte-Laptop-Hackintosh-EFI/releases/download/latest/Gigabyte-AERO-17-SA-EFI.7z) · [Details](https://ocboot.com/gigabyte-aero-17-sa-efi/)
-- **Gigabyte AORUS 15G KB SB WB XB YB** — [EFI Download](https://github.com/ocboot/Gigabyte-Laptop-Hackintosh-EFI/releases/download/latest/Gigabyte-AORUS-15G-KB-SB-WB-XB-YB-EFI.7z) · [Details](https://ocboot.com/gigabyte-aorus-15g-kb-sb-wb-xb-yb-efi/)
+- **Gigabyte AERO 15 WB XB KB SB YB** — [EFI Download](https://github.com/ocboot/Gigabyte-Laptop-Hackintosh-EFI/releases/download/latest/Gigabyte-AERO-15-WB-XB-KB-SB-YB-EFI.7z) · [Details](https://ocboot.com/gigabyte-aero-15-wb-xb-kb-sb-yb-hackintosh-efi/)
+- **Gigabyte AERO 15X 15W v8** — [EFI Download](https://github.com/ocboot/Gigabyte-Laptop-Hackintosh-EFI/releases/download/latest/Gigabyte-AERO-15X-15W-v8-EFI.7z) · [Details](https://ocboot.com/gigabyte-aero-15x-15w-v8-hackintosh-efi/)
+- **Gigabyte AERO 17 SA** — [EFI Download](https://github.com/ocboot/Gigabyte-Laptop-Hackintosh-EFI/releases/download/latest/Gigabyte-AERO-17-SA-EFI.7z) · [Details](https://ocboot.com/gigabyte-aero-17-sa-hackintosh-efi/)
+- **Gigabyte AORUS 15G KB SB WB XB YB** — [EFI Download](https://github.com/ocboot/Gigabyte-Laptop-Hackintosh-EFI/releases/download/latest/Gigabyte-AORUS-15G-KB-SB-WB-XB-YB-EFI.7z) · [Details](https://ocboot.com/gigabyte-aorus-15g-kb-sb-wb-xb-yb-hackintosh-efi/)
 
 ## Installation Guide
 
